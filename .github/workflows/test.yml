@@ -1,0 +1,10 @@
+name: Check Push Payload
+on: [push]
+
+jobs:
+  debug:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dump Before SHA
+        run: |
+          echo "今回の before SHA は: ${{ github.event.before }}"
